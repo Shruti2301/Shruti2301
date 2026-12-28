@@ -21,7 +21,7 @@ Contributing to data science initiatives through the ChiEAC project. Interested 
 **Current focus:**
 - Exploring project requirements and identifying useful data sources.
 - Understanding data preparation, analysis, and evaluation workflows.
-- Developing practical data science solutions.
+- Reading books.
 - Documenting findings and project progress.
 
 *More project details and deliverables will be added as the work progresses.*
