@@ -36,7 +36,7 @@ Research interests include multimodal learning, sensor fusion, and machine learn
 
 ---
 
-## Selected Projects
+## Selected Past Projects (not working on them actively anymore)
 
 ### Fairness-Aware COVID-19 Classification
 
