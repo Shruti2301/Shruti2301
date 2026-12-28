@@ -18,7 +18,7 @@ I'm a software engineer interested in applied AI, consumer products, decor and f
 My background includes software development, machine learning research, NLP, computer vision, and multimodal systems. 
 I've worked across different stages of development, from data preparation and model experimentation to backend development and application deployment.
 
-I enjoy learning how things work, exploring new technologies, visiting history or mueseums and building projects that solve practical problems.
+I enjoy learning how things work, exploring new technologies, building projects that solve practical problems.
 
 ---
 
