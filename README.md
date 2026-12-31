@@ -30,7 +30,7 @@ I love to earn and physically hold some cash and get some money in my account, s
 
 *More project details and deliverables will be added as the work progresses.*
 
-I have 3 email IDs where you can reach me (ordered by Recency)
+I have 3 email IDs where you can reach out to me (ordered by Recency)
 - shrutimandaokar2301@gmail.com
 - shrutimandaokar.connect@gmail.com
 - shruti.mandaokar@gmail.com
