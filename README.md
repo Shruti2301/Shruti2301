@@ -26,6 +26,11 @@ Contributing to data science initiatives through the ChiEAC project. Interested 
 
 *More project details and deliverables will be added as the work progresses.*
 
+I have 3 email IDs where you can reach me (ordered by Recency)
+- shrutimandaokar2301@gmail.com
+- shrutimandaokar.connect@gmail.com
+- shruti.mandaokar@gmail.com
+
 ---
 
 ## About
