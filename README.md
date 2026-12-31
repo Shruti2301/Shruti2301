@@ -17,6 +17,8 @@
 *Data Science Alliance · Volunteer*
 
 Contributing to data science initiatives through the ChiEAC project. Interested in applying data analysis, machine learning, and software development to practical problems.
+
+
 I love to earn and physically hold some cash and get some money in my account, so either we can get a coffee together to work on making an interesting project, or we can connect online to exchange necessary information.
 
 
